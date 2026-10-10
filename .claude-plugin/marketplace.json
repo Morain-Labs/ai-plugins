@@ -1,0 +1,10 @@
+{
+  "name": "morain-labs",
+  "owner": {
+    "name": "Morain Labs"
+  },
+  "plugins": [],
+  "metadata": {
+    "description": "Zac's plugins, mods and skills for AI coding agents. Built for Claude Code first."
+  }
+}
