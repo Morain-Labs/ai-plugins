@@ -4,8 +4,8 @@ This repo is public. It is the `morain-labs` marketplace. Anyone can read every 
 
 ## What goes in
 
-- A plugin arrives here from the private ai-lab repo, by a pull request, after a privacy check.
-- New plugins never start here. They start in ai-lab and move only once they prove out.
+- Plugins are developed and proven in a private repository before arriving here by pull request, after a privacy check.
+- New plugins never start here.
 - A plugin based on someone else's work keeps its original LICENSE file, and its README names and links the original at the top.
 
 ## The privacy check
